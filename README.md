@@ -12,17 +12,7 @@ SlimyTreeTaps 受到知名模组 [工业2](https://www.curseforge.com/minecraft/
 
 ## 下载 SlimyTreeTaps
 
-你可以在这里下载SlimyTreeTaps: [下载SlimyTreeTaps](https://builds.guizhanss.net/ybw0014/SlimyTreeTaps-CN/master)
-
-<p align="center">
-  <a href="https://github.com/ybw0014/SlimyTreeTaps-CN/actions/workflows/maven.yml">
-    <img src="https://github.com/ybw0014/SlimyTreeTaps-CN/actions/workflows/maven.yml/badge.svg" alt="Java CI"/>
-  </a>
-
-  <a href="https://builds.guizhanss.net/ybw0014/SlimyTreeTaps-CN/master">
-    <img src="https://builds.guizhanss.net/f/ybw0014/SlimyTreeTaps-CN/master/badge.svg" alt="Build status"/>
-  </a>
-</p>
+[下载 SlimyTreeTaps](https://resources.guizhanss.com/plugin/SlimyTreeTaps)
 
 ## Discord
 
