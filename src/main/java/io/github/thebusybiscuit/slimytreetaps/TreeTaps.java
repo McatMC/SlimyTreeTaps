@@ -199,7 +199,7 @@ public class TreeTaps extends JavaPlugin implements SlimefunAddon {
 		new SlimefunItem(itemGroup, rubber, rubberFactoryType,
 		new ItemStack[] {
 				null, null, null,
-				null, stickyResin, null,
+				null, new SlimefunItemStack(stickyResin, 2), null,
 				null, null, null
 		}).register(this);
 
